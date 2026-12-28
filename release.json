@@ -1,0 +1,16 @@
+{
+  "available": true,
+  "version": "1.0.1",
+  "build": 73,
+  "bundleIdentifier": "com.nekki.shadowfight",
+  "path": "/zovutsasha/shadow-fight-2-legacy/releases/download/1.0.1-73/Shadow-Fight-2-Legacy-1.0.1-73.ipa",
+  "bytes": 128081102,
+  "sha256": "6057a87088107d14ccb7640faf5a5412d80b0b12aee30e351cb5546d4fdccfd4",
+  "manifest": "https://raw.githubusercontent.com/zovutsasha/shadow-fight-2-legacy/updates/manifests/73.plist",
+  "download": "https://github.com/zovutsasha/shadow-fight-2-legacy/releases/download/1.0.1-73/Shadow-Fight-2-Legacy-1.0.1-73.ipa",
+  "changes": [
+    "Проверка обновлений и установка теперь работают через GitHub.",
+    "Если проверка через GitHub недоступна, игра попробует резервный сервер.",
+    "Версия осталась 1.0.1. Номер новой сборки — 73."
+  ]
+}
